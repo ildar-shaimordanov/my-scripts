@@ -10,7 +10,7 @@ yt-dlp \
 	done
 	printf "bv*+ba/b"
 )" \
---format-sort "+size,+br" \
+--format-sort "+vbr" \
 "$@"
 
 # +++
