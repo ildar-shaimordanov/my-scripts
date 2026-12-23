@@ -1,0 +1,19 @@
+#!/bin/sh
+
+yt-dlp \
+--format "$(
+	for n in 360 480 720
+	do
+		s="[height>=$(( n-10 ))][height<=$(( n+10 ))]"
+		printf "bv*$s+ba/b$s/"
+	done
+	printf "bv*+ba/b"
+)" \
+--format-sort "+size,+br" \
+"$@"
+
+# +++
+#
+# Download compact watchable video (prefer 360p, fallback to 480p/720p/any)
+#
+# ---
