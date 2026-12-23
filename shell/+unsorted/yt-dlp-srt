@@ -1,6 +1,6 @@
 #!/bin/sh
 
-yt-dlp --write-subs --sub-format srt --convert-subs srt "$@"
+yt-dlp --verbose --write-subs --sub-format srt --convert-subs srt "$@"
 
 # +++
 #
