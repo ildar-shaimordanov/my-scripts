@@ -1,7 +1,6 @@
 #!/bin/sh
 
 yt-dlp \
---verbose \
 --format "$(
 	for n in 360 480 720
 	do

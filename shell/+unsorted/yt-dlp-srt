@@ -1,9 +1,0 @@
-#!/bin/sh
-
-yt-dlp --verbose --write-subs --sub-format srt --convert-subs srt "$@"
-
-# +++
-#
-# Download video with srt subs
-#
-# ---

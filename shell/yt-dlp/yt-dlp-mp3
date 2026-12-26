@@ -1,6 +1,6 @@
 #!/bin/sh
 
-yt-dlp --verbose --extract-audio --audio-format mp3 "$@"
+yt-dlp --extract-audio --audio-format mp3 "$@"
 
 # +++
 #
