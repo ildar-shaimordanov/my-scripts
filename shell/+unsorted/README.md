@@ -255,33 +255,6 @@ Extract some gpg values
     # print a fingerprint for this gpg key
     gpg_value_of fpr 'John Doe'
 
-# `./ldif-decode`
-
-Unwrap and decode LDIF data streams
-
-
-    Unwrap and decode LDIF data streams
-    
-    Usage:
-    	ldapsearch ... | ldif-decode [OPTIONS]
-    	ldif-decode [OPTIONS] < FILE
-    	ldif-decode [OPTIONS] FILE...
-    
-    Options:
-    	-b	Decode base64-encoded values
-    	-j	Pretty-print JSON data
-    
-
-
-Requirements
-
-- bash 4.4+
-- awk
-- base64
-- jq
-- sed
-- hexdump
-
 # `./net-lib.sh`
 
 Convert a pre-validated netmask to a network prefix
@@ -542,12 +515,4 @@ Example
     # Commenting the next line turns debugging off
     xtrace \
     some-command --with --numerous --options and some parameters
-
-# `./yt-dlp-mp3`
-
-Download and extract mp3 audio only
-
-# `./yt-dlp-srt`
-
-Download video with srt subs
 

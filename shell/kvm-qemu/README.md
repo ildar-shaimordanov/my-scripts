@@ -72,3 +72,28 @@ Technical details for `virt-list -n [-a]`:
 Because of some limitation of XPath used in `virsh ... --xpath` (at
 least in the version I use), `sed` is used to perform some replacement.
 
+# `./virt-purge-vm`
+
+Delete VM and clean all its artifacts
+
+Behavior:
+
+- Validates VM state before prompting for confirmation
+- Inherits and preserves native virsh stderr messages
+- Exits with non-zero code on any failure or cancellation
+
+
+    Delete VM and clean all its artifacts
+    
+    Usage:
+    	virt-purge-vm [OPTIONS] VM
+    
+    Options:
+    	-y	Confirm purging
+
+
+Requirements
+
+- virsh
+- POSIX-compliant shell (dash, ash, bash, etc.)
+
